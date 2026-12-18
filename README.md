@@ -53,4 +53,4 @@ The testbench generates a clock signal, applies reset and provides different ser
 - Writing testbenches and analyzing simulation waveforms.
 
 ## Author
-Verilog HDL Practice Projects
+S KOWSIKA | ECE STUDENT
